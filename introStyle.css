@@ -140,12 +140,3 @@ body, html {
     opacity: 0;
     transition: opacity 1s ease-in-out;
   }
-
-/* =========================================================
-   RESPONSIVE — intro screen
-   ========================================================= */
-@media (max-width: 768px) {
-  .custom-button { font-size: 18px; padding: 12px 24px; }
-  #skip-button { font-size: 14px; padding: 10px 18px; width: auto; bottom: 6%; right: 6%; }
-  #transitionVideo { object-fit: contain; background: #000; } /* show the whole chant video on a tall screen */
-}

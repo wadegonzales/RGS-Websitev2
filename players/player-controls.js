@@ -7,23 +7,19 @@ window.onload = () => {
     track.dataset.percentage = "0"; // Default: initial position
 };
 
-// Phones and tablets show the teams as a list, so the drag track is only used on wider screens
-const isPhone = () => window.matchMedia('(max-width: 1024px)').matches;
+window.onmousedown = e => {
+    track.dataset.mouseDownAt = e.clientX;
+};
 
-function dragStart(x) {
-    if (isPhone()) return;
-    track.dataset.mouseDownAt = x;
-}
-
-function dragEnd() {
+window.onmouseup = () => {
     track.dataset.mouseDownAt = "0";
     track.dataset.prevPercentage = track.dataset.percentage;
-}
+};
 
-function dragMove(x) {
-    if (isPhone() || track.dataset.mouseDownAt === "0") return;
+window.onmousemove = e => {
+    if (track.dataset.mouseDownAt === "0") return;
 
-    const mouseDelta = parseFloat(track.dataset.mouseDownAt) - x,
+    const mouseDelta = parseFloat(track.dataset.mouseDownAt) - e.clientX,
         maxDelta = window.innerWidth / 2;
 
     const percentage = (mouseDelta / maxDelta) * -75;
@@ -41,19 +37,111 @@ function dragMove(x) {
             objectPosition: `${nextPercentage + 100}% 50%`
         }, { duration: 800, fill: "forwards" });
     }
-}
+};
 
-// Mouse
-window.onmousedown = e => dragStart(e.clientX);
-window.onmouseup = dragEnd;
-window.onmousemove = e => dragMove(e.clientX);
+document.querySelectorAll('.hold > .player').forEach(player => {
+    player.addEventListener('click', () => {
+        
+        const action = player.getAttribute('data-action');
+        
+        // Hide all card descriptions initially
+        document.querySelectorAll('.card-description').forEach(desc => {
+            desc.style.display = 'none';
+        });
 
-// Touch (tablets)
-window.addEventListener('touchstart', e => dragStart(e.touches[0].clientX), { passive: true });
-window.addEventListener('touchend', dragEnd);
-window.addEventListener('touchmove', e => dragMove(e.touches[0].clientX), { passive: true });
+        // Display the corresponding card description based on the action
+        switch(action) {
+            case 'ml-action':
+                document.querySelector('.card-description.ml').style.display = 'block';
+                break;
+            case 'valo-action':
+                document.querySelector('.card-description.valo').style.display = 'block';
+                break;
+            case 'hok-action':
+                document.querySelector('.card-description.hok').style.display = 'block';
+                break;
+            case 'codm-action':
+                document.querySelector('.card-description.codm').style.display = 'block';
+                break;
+            case 'dota-action':
+                document.querySelector('.card-description.dota').style.display = 'block';
+                break;
+            case 'tekken-action':
+                document.querySelector('.card-description.tekken').style.display = 'block';
+                break;                   
+            default:
+                console.log('Default action or unknown action.');
+        }
+    });
+});
+// Add event listeners for the close buttons
+document.querySelectorAll('.description-close').forEach(button => {
+    button.addEventListener('click', () => {
+        // Hide the parent .card-description with fade-out effect
+        const description = button.parentElement;
+        description.classList.remove('show');
+        
+        // Reset the background filter
+        document.querySelector('.interface').classList.remove('dark-background');
+    });
+});
 
 let isDragging = false;
+
+document.querySelectorAll('.hold > .player').forEach(player => {
+    player.addEventListener('mousedown', (e) => {
+        isDragging = false; // Reset dragging state on mouse down
+    });
+
+    player.addEventListener('mousemove', (e) => {
+        isDragging = true; // Set dragging state when mouse is moving
+    });
+
+    player.addEventListener('click', (e) => {
+        if (!isDragging) { // Only trigger click if not dragging
+            const action = player.getAttribute('data-action');
+
+            // Hide all card descriptions initially
+            document.querySelectorAll('.card-description').forEach(desc => {
+                desc.classList.remove('show');
+            });
+
+            // Display the corresponding card description with slide-in effect
+            switch (action) {
+                case 'ml-action':
+                    document.querySelector('.card-description.ml').classList.add('show');
+                    break;
+                case 'valo-action':
+                    document.querySelector('.card-description.valo').classList.add('show');
+                    break;
+                case 'hok-action':
+                    document.querySelector('.card-description.hok').classList.add('show');
+                    break;
+                case 'codm-action':
+                    document.querySelector('.card-description.codm').classList.add('show');
+                    break;
+                case 'dota-action':
+                    document.querySelector('.card-description.dota').classList.add('show');
+                    break;
+                case 'tekken-action':
+                    document.querySelector('.card-description.tekken').classList.add('show');
+                    break;
+                default:
+                    console.log('Default action or unknown action.');
+            }
+        }
+    });
+});
+
+// Add event listeners for the close buttons
+document.querySelectorAll('.description-close').forEach(button => {
+    button.addEventListener('click', () => {
+        // Hide the parent .card-description with slide-out effect
+        const description = button.parentElement;
+        description.classList.remove('show');
+    });
+});
+
 
 // Add event listeners to each player card
 document.querySelectorAll('.player').forEach(player => {
@@ -130,4 +218,4 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   
     fadeElements.forEach(el => observer.observe(el));
-  });
+  });

@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Players</title>
+    <link rel="stylesheet" href="../headstyle.css">
+    <link rel="stylesheet" href="../players/player.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <script src="../script.js" defer></script>
+
+</head>
+<body>
+    <div class="topHead">
+        <div class="header">
+            <div class="rgsWord">
+                <a href="../homepage.html"><img src="../reso/images/Page 9.png" alt="logo" class="logo"></a>
+                <p class="res"><a href="../homepage.html"> RESPONSIBLE</a></p>
+                <p class="game"><a href="../homepage.html">GAMERS</a></p>
+                <p class="soc"><a href="../homepage.html">SOCIETY</a></p>   
+            </div>
+
+            <div class="followUs">
+                <i class="fa-brands fa-square-facebook"></i>
+                <i class="fa-brands fa-square-x-twitter"></i>
+                <i class="fa-brands fa-square-instagram"></i>
+                <i class="fa-brands fa-discord"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+        </div>
+        <div class="navBar">
+            <div class="navi">  
+                <li class="navBut"><a href="../matches/matches.html" class="args">matches</a></li>
+                <li class="navBut"><a href="../players/player.html" class="args" id="playerNav">teams</a></li>
+                <li class="navBut"><a href="../store/store.html" class="args">store</a></li>
+                <li class="navBut"><a href="../aboutUs/aboutUs.html" class="args">about us</a></li>
+            </div>
+        </div>
+    </div>
+        <section class="interface">
+                
+                <div class="hold" id="hold" data-mouse-down-at = "0" data-prev-percentage="0">
+                    <div class="RGS-label">
+                        <div class="rgsWord" style="display: flex; flex-direction: column; align-items: end;" >
+                            <p class="res" style="font-size: 50px;">RESPONSIBLE</p>
+                            <p class="game" style="font-size: 50px;">GAMERS</p>
+                            <p class="soc" style="font-size: 50px;">SOCIETY</p>   
+                        </div>
+                    </div>
+                <div class="player A" data-action = "ml-action" draggable="false">
+                    <div class="card">
+                        <div class="headPlayer">/MOBILE LEGENDS</div>
+                        <div class="polygon">
+                            <div class="gameIconContainer">
+                                <img src="../gameIcons/mlOrange.png" alt="valo" class="val" draggable="false">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-sheet">
+                        <button class="close-description"><div class="close-unskew">X</div></button>
+                        <h1 class="card-sheet-head"><div class="team-skew"><div class="team-unskew">TEAM ALLIANCE</div></div></h1>
+                        <ul class="ingame-name-container">
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">Marlo</div>
+                                </div>
+                                <div class="ingame-name-skew back">
+                                    <div class="team-unskew back">
+                                        Marlo Amante
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="../reso/playersML/marloP.png" alt="" class="player-profile">
+                                </div>
+                            </li>
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">Iden</div>
+                                </div>
+                                <div class="ingame-name-skew back">
+                                    <div class="team-unskew back">
+                                        Iden Clark Rubinos
+                                    </div>
+                                </div>
+                                <div class="profile-container" id="idenP">
+                                    <div class="profile-gradient"></div>
+                                    <img src="../reso/playersML/idenP.png" alt="" class="player-profile" >
+                                </div>
+                            </li>
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">John mark</div>
+                                </div>
+                                <div class="ingame-name-skew back" style="left: 9%;">
+                                    <div class="team-unskew back">
+                                        John Mark Gualderama
+                                    </div>
+                                </div>
+                                <div class="profile-container"  id="johnP">
+                                    <div class="profile-gradient"></div>
+                                    <img src="../reso/playersML/johnP.png" alt="" class="player-profile">
+                                </div>
+                            </li>
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">Mac Ken</div>
+                                </div>
+                                <div class="ingame-name-skew back" style="left: 5%;">
+                                    <div class="team-unskew back">
+                                        Mac Ken Ryan Cabahug
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="../reso/playersML/macP.png" alt="" class="player-profile">
+                                </div>
+                            </li>
+                           <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">Angelo</div>
+                                </div>
+                                <div class="ingame-name-skew back" style="left: 5%;">
+                                    <div class="team-unskew back">
+                                        Angelo James Magdalaga
+                                    </div>
+                                </div>
+                                <div class="profile-container" id="angP">
+                                    <div class="profile-gradient"></div>
+                                    <img src="../reso/playersML/angP.png" alt="" class="player-profile" id="angProfile" style="top: -32%; left: -10%;">
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="player A" data-action="valo-action" draggable="false">
+                    <div class="card">
+                        <div class="headPlayer">/VALORANT</div>
+                        <div class="polygon">
+                            <div class="gameIconContainer">
+                                <img src="../gameIcons/valoOrange.png" alt="valo" class="val" draggable="false">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-sheet">
+                        <button class="close-description"><div class="close-unskew">X</div></button>
+                        <h1 class="card-sheet-head"><div class="team-skew"><div class="team-unskew">TEAM MLY</div></div></h1>
+                        <ul class="ingame-name-container">
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">Mufasaa</div>
+                                </div>
+                                <div class="ingame-name-skew back">
+                                    <div class="team-unskew back">
+                                        Kenshin Ceniza
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="../reso/playersML/s" alt="profile" class="player-profile">
+                                </div>
+                            </li>
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">Naelo</div>
+                                </div>
+                                <div class="ingame-name-skew back" id="long-back">
+                                    <div class="team-unskew back" >
+                                        Francis Rafael Demant
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="../reso/playersML/s" alt="profile" class="player-profile">
+                                </div>
+                            </li>
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">Kaparapiza</div>
+                                </div>
+                                <div class="ingame-name-skew back" style="left: 10%;">
+                                    <div class="team-unskew back">
+                                        Philip Brylle Sasing
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="../reso/playersML/s" alt="profile" class="player-profile">
+                                </div>
+                            </li>
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">Secuzi</div>
+                                </div>
+                                <div class="ingame-name-skew back">
+                                    <div class="team-unskew back">
+                                        Harold Filomeno
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="../reso/playersML/s" alt="profile" class="player-profile">
+                                </div>
+                            </li>
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">Japhet</div>
+                                </div>
+                                <div class="ingame-name-skew back" style="left: 10%;">
+                                    <div class="team-unskew back">
+                                        Japhet Villagonzalo
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="../reso/playersML/s" alt="profile" class="player-profile">
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="player A" data-action = "hok-action" draggable="false" draggable="false">
+                    <div class="card">
+                        <div class="headPlayer">/HONOR OF KINGS</div>
+                        <div class="polygon">
+                            <div class="gameIconContainer">
+                                <img src="../gameIcons/hokOrange.png" alt="valo" class="val" draggable="false">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-sheet">
+                        <button class="close-description"><div class="close-unskew">X</div></button>
+                        <h1 class="card-sheet-head"><div class="team-skew"><div class="team-unskew">TEAM PATO</div></div></h1>
+                        <ul class="ingame-name-container">
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">LOKIKUN</div>
+                                </div>
+                                <div class="ingame-name-skew back">
+                                    <div class="team-unskew back">
+                                        WADE GONZALES
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="../reso/playersHOK/lokikunP.png" alt="profile" class="player-profile">
+                                </div>
+                            </li>
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">SCARVY</div>
+                                </div>
+                                <div class="ingame-name-skew back">
+                                    <div class="team-unskew back">
+                                        Arvy Legarde
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="../reso/playersHOK/scarvP.png" alt="profile" class="player-profile" style="filter: saturate(1.0);">
+                                </div>
+                            </li>
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">HadamT</div>
+                                </div>
+                                <div class="ingame-name-skew back">
+                                    <div class="team-unskew back">
+                                        daniel tabunlupa
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="../reso/playersHOK/hadamP.png" alt="profile" class="player-profile">
+                                </div>
+                            </li>
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">Jeanzahm</div>
+                                </div>
+                                <div class="ingame-name-skew back">
+                                    <div class="team-unskew back">
+                                        Ynaki lloyd Viador
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="../reso/playersHOK/jeanP.png" alt="profile" class="player-profile">
+                                </div>
+                            </li>
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">Mancao</div>
+                                </div>
+                                <div class="ingame-name-skew back" style="left: 5%;">
+                                    <div class="team-unskew back">
+                                        John Joffered Mancao
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="../reso/playersHOK/mancaoP.png" alt="profile" class="player-profile" style="left: -5%;">
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="player A" data-action = "codm-action" draggable="false">
+                    <div class="card">
+                        <div class="headPlayer">/CALL OF DUTY: MOBILE</div>
+                        <div class="polygon">
+                            <div class="gameIconContainer">
+                                <img src="../gameIcons/codmOrange.png" alt="valo" class="val" draggable="false">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-sheet">
+                        <button class="close-description"><div class="close-unskew">X</div></button>
+                        <h1 class="card-sheet-head"><div class="team-skew"><div class="team-unskew">TEAM PATO</div></div></h1>
+                        <ul class="ingame-name-container">
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">LOKIKUN</div>
+                                </div>
+                                <div class="ingame-name-skew back">
+                                    <div class="team-unskew back">
+                                        ID:429211457
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="../reso/playersHOK/lokikunP.png" alt="profile" class="player-profile">
+                                </div>
+                            </li>
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">SCARVY</div>
+                                </div>
+                                <div class="ingame-name-skew back">
+                                    <div class="team-unskew back">
+                                        ID:429211457
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="../reso/playersHOK/scarvP.png" alt="profile" class="player-profile">
+                                </div>
+                            </li>
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">HadamT</div>
+                                </div>
+                                <div class="ingame-name-skew back">
+                                    <div class="team-unskew back">
+                                        ID:429211457
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="../reso/playersHOK/hadamP.png" alt="profile" class="player-profile">
+                                </div>
+                            </li>
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">Jeanzahm</div>
+                                </div>
+                                <div class="ingame-name-skew back">
+                                    <div class="team-unskew back">
+                                        ID:429211457
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="../reso/playersHOK/jeanP.png" alt="profile" class="player-profile">
+                                </div>
+                            </li>
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">Mancao</div>
+                                </div>
+                                <div class="ingame-name-skew back">
+                                    <div class="team-unskew back">
+                                        ID:429211457
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="../reso/playersHOK/mancaoP.png" alt="profile" class="player-profile">
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="player A" data-action = "dota-action" draggable="false">
+                    <div class="card">
+                        <div class="headPlayer">/DOTA 2</div>
+                        <div class="polygon">
+                            <div class="gameIconContainer">
+                                <img src="../gameIcons/dotaOrange.png" alt="valo" class="val" draggable="false">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-sheet">
+                        <button class="close-description"><div class="close-unskew">X</div></button>
+                        <h1 class="card-sheet-head"><div class="team-skew"><div class="team-unskew">TEAM ?????</div></div></h1>
+                        <ul class="ingame-name-container">
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">JerAx</div>
+                                </div>
+                                <div class="ingame-name-skew back">
+                                    <div class="team-unskew back">
+                                        Eljer Altamarino
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="" alt="profile" class="player-profile">
+                                </div>
+                            </li>
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">Aaron</div>
+                                </div>
+                                <div class="ingame-name-skew back">
+                                    <div class="team-unskew back">
+                                        Prinz Aaron Acaso
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="" alt="profile" class="player-profile">
+                                </div>
+                            </li>
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">Simelic</div>
+                                </div>
+                                <div class="ingame-name-skew back" style="left: 5%;">
+                                    <div class="team-unskew back">
+                                        Fritz Aldeen Bontuyan
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="" alt="profile" class="player-profile">
+                                </div>
+                            </li>
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">Anching</div>
+                                </div>
+                                <div class="ingame-name-skew back" style="left: 10%;">
+                                    <div class="team-unskew back">
+                                        Jose Francis Rivera
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="" alt="profile" class="player-profile">
+                                </div>
+                            </li>
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">Dave</div>
+                                </div>
+                                <div class="ingame-name-skew back">
+                                    <div class="team-unskew back">
+                                        Dave Lopez
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="" alt="profile" class="player-profile">
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="player A" data-action = "tekken-action" draggable="false">
+                    <div class="card">
+                        <div class="headPlayer">/TEKKEN 8</div>
+                        <div class="polygon">
+                            <div class="gameIconContainer">
+                                <img src="../gameIcons/tekkenOrange.png" alt="valo" class="val" style="height: 200px; width: 200px;" draggable="false">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-sheet">
+                        <button class="close-description"><div class="close-unskew">X</div></button>
+                        <h1 class="card-sheet-head"><div class="team-skew"><div class="team-unskew">TEKKEN 8 CHAMPION</div></div></h1>
+                        <ul class="ingame-name-container">
+                            <li class="ingame-name">
+                                <div class="ingame-name-skew front">
+                                    <div class="team-unskew">xaxan</div>
+                                </div>
+                                <div class="ingame-name-skew back">
+                                    <div class="team-unskew back">
+                                        Vincent Devilleres
+                                    </div>
+                                </div>
+                                <div class="profile-container">
+                                    <div class="profile-gradient"></div>
+                                    <img src="" alt="profile" class="player-profile">
+                                </div>
+                            </li>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <div class="join-container">
+                <p>Ready to conquer the game?</p>
+                <button class="join-button"  onclick="navigatefb()">Join RGS</button>
+            </div>
+            <div class="bottom-nav">
+                <div class="nav-sect">
+                    <ul>
+                        <li><a href="" class="bottom-nav-a">RGS</a></li>
+                        <li><a href="" class="bottom-nav-a">Product</a></li>
+                        <li><a href="" class="bottom-nav-a">About Us</a></li>
+                        <li><a href="" class="bottom-nav-a">Contact</a></li>
+                    </ul>
+                    <div class="followUsFoot">
+                        <i class="fa-brands fa-square-facebook"></i>
+                        <i class="fa-brands fa-square-x-twitter"></i>
+                        <i class="fa-brands fa-square-instagram"></i>
+                        <i class="fa-brands fa-discord"></i>
+                        <i class="fa-brands fa-youtube"></i>
+                    </div>
+                </div>
+               
+                <hr>
+                <p class="origin">2018-2024 RGS Org and Policies</p>
+            </div>
+        </footer>
+
+    <!-- Chatbot -->
+    <div class="chatBot">
+        <a id="chatbotToggle" onclick="toggleChatbot()">
+            <img src="../reso/images/Page 9.png" alt="chatBot" class="loogo">
+        </a>
+    </div>
+
+    <div id="chatbotBox" class="chatbot-box hidden">
+        <div class="chatbot-header">
+            RGSsistant
+            <div class="header-buttons">
+                <button class="reset-btn" onclick="resetChatbot()">Reset</button>
+                <button class="close-btn" onclick="closeChatbot()">×</button>
+            </div>
+        </div>
+        <div class="chatbot-body">
+            <!-- Messages will appear here -->
+        </div>
+        <div class="chatbot-faq">
+            <p>Welcome to RGS</p>
+            <div class="faq-buttons">
+                <button onclick="handleFaqClick('What is RGS?')">What is RGS?</button>
+                <button onclick="handleFaqClick('What is the purpose of this organization?')">What is the purpose of thid organization?</button>
+                <button onclick="handleFaqClick('What are the organizations responsibilities?')">What are the organization's responsibilities</button>
+                <button onclick="handleFaqClick('When was this organization established?')">When was this organization established?</button>
+            </div>
+        </div>
+        <div class="chatbot-footer">
+            <input type="text" placeholder="Type a message...">
+            <button>Send</button>
+        </div>
+    </div>
+
+    <script src="player-controls.js">
+    
+
+    </script>
+</body>
+</html>

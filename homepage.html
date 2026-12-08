@@ -91,27 +91,27 @@
         <div class="imgPatternGames"></div>
             <div class="polygon A">
                 <img src="./gameIcons/dotaOrange.png" alt="dota" class="gameIcons">
-                <video src="./reso/vid/dotaH.mp4" loop muted playsinline preload="none" class="vid-highlights"></video>
+                <video src="./reso/vid/dotaH.mp4" autoplay loop muted class="vid-highlights"></video>
             </div>
             <div class="polygon B">
                 <img src="./gameIcons/mlOrange.png" alt="ml" class="gameIcons">
-                <video src="./reso/vid/mlH.mp4" loop muted playsinline preload="none" class="vid-highlights"></video>
+                <video src="./reso/vid/mlH.mp4" autoplay loop muted class="vid-highlights"></video>
             </div>
             <div class="polygon C">
                 <img src="./gameIcons/hokOrange.png" alt="hok" class="gameIcons">
-                <video src="./reso/vid/hokH.mp4" loop muted playsinline preload="none" class="vid-highlights"></video>
+                <video src="./reso/vid/hokH.mp4" autoplay loop muted class="vid-highlights"></video>
             </div>
             <div class="polygon D">
                 <img src="./gameIcons/tekkenOrange.png" alt="tek" class="gameIcons" style="height: 200px; width: 200px; position: absolute;">
-                <video src="./reso/vid/tekkenH.mp4" loop muted playsinline preload="none" class="vid-highlights"></video>
+                <video src="./reso/vid/tekkenH.mp4" autoplay loop muted class="vid-highlights"></video>
             </div>
             <div class="polygon E">
                 <img src="./gameIcons/valoOrange.png" alt="val" class="gameIcons">
-                <video src="./reso/vid/valoH.mp4" loop muted playsinline preload="none" class="vid-highlights" style="height: 150%"></video>
+                <video src="./reso/vid/valoH.mp4" autoplay loop muted class="vid-highlights" style="height: 150%"></video>
             </div>
             <div class="polygon F"  style="overflow: hidden;">
                 <img src="./gameIcons/codmOrange.png" alt="cod" class="gameIcons">
-                <video src="./reso/vid/codmHi.mp4" loop muted playsinline preload="none" class="vid-highlights"></video>
+                <video src="./reso/vid/codmHi.mp4" autoplay loop muted class="vid-highlights"></video>
             </div>
     </section>
 
@@ -275,8 +275,6 @@ const imgScale = document.querySelectorAll(".gameIcons");
 
 hoverLogos.forEach((polygon, index) => {
     polygon.addEventListener("mouseenter", () => {
-        // Videos load only when a tile is hovered/tapped (saves ~96 MB on phones)
-        videos[index].play().catch(() => {});
         videos[index].style.opacity = ".5"; 
         imgScale[index].style.opacity = "1";
         videos[index].style.transform = "scale(.7)";
@@ -285,7 +283,7 @@ hoverLogos.forEach((polygon, index) => {
     polygon.addEventListener("mouseleave", () => {
         imgScale[index].style.opacity = "1";
         videos[index].style.opacity = "0"; 
-        videos[index].pause();
+        
     });
 });
 
@@ -394,7 +392,11 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 
+const clickPolygon = document.querySelectorAll('.polygon');
+
+
+    clickPolygon.forEach(clickPolygon, index)
 
 </script>
 
-</html>
+</html>
