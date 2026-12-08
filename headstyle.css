@@ -1,0 +1,667 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style-type: none;  
+    text-decoration: none;
+    font-family: geom;
+}
+
+::-moz-selection { /* Code for Firefox */
+  background: #ff6600fb;
+}
+
+::selection {
+  background: #ff6600fb;
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 15px;
+}
+
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background-image: linear-gradient(45deg,#ff6600fb,#a21c01,#f3c017);
+}
+
+html{
+  font-size: 16px;
+}
+
+@font-face {
+    font-family: geom;
+    src: url(./reso/geom.ttf);
+}
+
+
+
+@font-face {
+  font-family: exo;
+  src: url(./reso/Exo-Regular.otf);
+}
+
+body{
+  height: 100vh;
+  width: 100%;
+  background-color: #111111;
+}
+
+.chatBot{
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  margin-right: 10px;
+
+ } 
+ .loogo{
+   width: 100px;
+ }
+ 
+
+ .logo{
+  object-fit: cover;
+  height: 120px;
+}
+
+.rgsWord{
+    padding: 0 10px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    height: 100%;
+}
+
+html {
+  font-size: 16px; /* Default */
+}
+
+.args{
+    padding: 50px;
+    color: white;
+  }
+  
+  .args:hover{
+    color: black;
+  }
+  
+  a{
+    text-decoration: none;
+    color: white;
+  }
+  
+  .res,
+  .game,
+  .soc {
+      
+      font-size: 1.2rem;
+      cursor: pointer;
+      color: white;
+      transition: 0.3s;
+  }
+  
+  .res::first-letter{
+      color: #FF6400;
+  }
+  
+  .game::first-letter{
+      color: #A21B01;
+  }
+  
+  .soc::first-letter{
+      color: #F3BE17;
+  }
+
+
+  .topHead{
+    position: relative;
+    height: 16vh;
+    background-color: transparent;
+    width: 100%;
+    z-index: 11111;
+  }
+
+.header{
+    height: 5rem;
+    width: 100%;
+    padding: 0 15%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000000;
+}
+
+
+.navBar{
+    background-color: #111111;
+    color: white;
+    width: 100%;
+    font-size: 15px;
+    text-transform: uppercase;
+    height: 4rem;
+    padding: 0 15%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  
+.followUs{
+    display: flex;
+    gap: 20px;
+}
+
+
+i{
+    color: white;
+    font-size: 1.5rem;
+    transition: .2s;
+}
+
+
+i:hover{
+    cursor: pointer;
+    color: rgb(184, 184, 184);
+}
+
+
+.navi{
+    gap: 50px;
+    align-items: center;
+    display: flex;
+    height: 100%;
+}
+
+.navBut{
+    text-decoration: none;
+    height: 100%;
+    z-index: 1;
+    cursor: pointer;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 135px;
+    padding: 0 80px;
+    transition: .5s;
+}
+
+.navBut:last-child{
+    white-space: nowrap;
+}
+
+.navBut:hover{
+    font-size: 20px;
+    color: black;
+    text-transform: uppercase;
+}
+
+
+.navBut::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transform: skew(-15deg);
+    z-index: -1;
+    transition: .5s;
+    background-color: black;
+    background: transparent;
+  }
+
+  .navBut:first-child:before {
+    background-color: black;
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transform: skew(-15deg);
+    transition: .5s;
+    z-index: -1;
+    background: transparent;
+  }
+
+  .navBut:hover::before{
+    background-image: linear-gradient(45deg,#ff6600fb,#a21c01,#f3c017);
+    transform: skew(-15deg) scale(1.2);
+  }
+
+  .navBut:first-child:hover::before{
+    background-image: linear-gradient(45deg,#ff6600fb,#a21c01,#f3c017);
+  }
+
+  .acc{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .AccountButt{
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: transparent;
+    background-color: white ;
+    transition: .3s;
+  }
+
+  .fa-solid{
+    color: white;
+    transition: .3s;
+  }
+
+  .fa-solid:hover{
+    color: rgb(170, 169, 169);
+  }
+
+  .AccountButt:hover{
+    background-image: linear-gradient(45deg,#ff6600fb,#a21c01,#f3c017);
+    color: white;
+  }
+
+  .chatBot {
+
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.loogo {
+    
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.loogo:hover {
+    transform: scale(1.1);
+}
+
+.chatbot-box {
+    font-family: exo;
+    position: fixed;
+    bottom: 160px;
+    right: 20px;
+    width: 350px;
+    max-height: 400px;
+    background-color: #111111;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    z-index: 1;
+    animation-duration: 0.5s;
+    animation-fill-mode: forwards;
+}
+
+.chatbot-box.show {
+  display: flex;
+  animation-name: slideUpFadeIn;
+}
+
+.chatbot-box.hidden {
+  display: none; /* Keep the element in DOM during animation */
+
+}
+
+.chatbot-box.hidden2 {
+  
+  animation-name: slideDownFadeOut;
+}
+
+
+
+
+@keyframes slideUpFadeIn {
+  from {
+      opacity: 0;
+      transform: translateY(50%);
+  }
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+
+@keyframes slideDownFadeOut {
+  from {
+      opacity: 1;
+      transform: translateY(0);
+  }
+  to {
+      opacity: 0;
+      transform: translateY(200%);
+  }
+}
+
+.chatbot-header {
+    background-color: #333333;
+    color: white;
+    padding: 10px;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.close-btn:hover {
+    color: #ff6600;
+}
+
+
+
+.chatbot-footer {
+    display: flex;
+    padding: 10px;
+    background-color: #333333;
+}
+
+.chatbot-footer input {
+    flex-grow: 1;
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.chatbot-footer button {
+    font-family: exo;
+    background-color: #ff6600;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.chatbot-footer button:hover {
+    background-color: #e05b00;
+}
+
+
+.hidden{
+  display: none;
+}
+
+
+
+/* Chatbot messages container */
+.chatbot-body {
+  padding: 15px;
+  color: white;
+  font-size: 14px;
+  flex-grow: 1;
+  background-color: #222222;
+  height: calc(100% - 90px); /* Adjust height to make space for header and footer */
+  overflow-y: auto; /* Enables vertical scrolling */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Base message styles */
+.message {
+  margin: 5px 0;
+  padding: 10px 15px;
+  border-radius: 15px;
+  max-width: 70%;
+  word-wrap: break-word;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* User message (right-aligned, orange background) */
+.message.user {
+  background-color: #ff6600;
+  color: white;
+  text-align: right;
+  align-self: flex-end; /* Pushes message to the right */
+  border-top-right-radius: 0;
+}
+
+/* AI message (left-aligned, gray background) */
+.message.ai {
+  background-color: #333333;
+  color: white;
+  text-align: left;
+  align-self: flex-start; /* Pushes message to the left */
+  border-top-left-radius: 0;
+}
+
+
+/* Add styles for FAQ section */
+.chatbot-faq {
+ 
+  background-color: #222;
+  padding: 10px;
+  color: #fff;
+  border-top: 1px solid #444;
+  font-size: 14px;
+}
+
+.faq-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.faq-buttons button {
+  padding: 5px 10px;
+  font-family: exo;
+  border: none;
+  border-radius: 4px;
+  background-color: #ff5722;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.faq-buttons button:hover {
+  background-color: #e64a19;
+}
+
+#carouselExampleInterval{
+    display: flex;
+    background-color: #0b0b0c;
+    position: relative;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 1000px;
+}
+
+footer{
+ background-color: rebeccapurple;
+}
+.followUsFoot{
+  display: flex;
+    gap: 20px;
+}
+.join-container{
+ background-color: #111111;
+ color: white;
+ font-size: 30px;
+ gap: 40px;
+ padding: 40px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+
+.join-button{
+ padding: 10px;
+ font-size: 20px;
+ border-radius: 5px;
+ color: #ffffff;
+ background-color: rgb(34, 34, 34);
+ border: none;
+ transition: .3s;
+ text-transform: uppercase;
+ 
+}
+.join-button:hover{
+  background-image: linear-gradient(45deg,#ff6600fb,#a21c01,#f3c017);
+  color: black;
+}
+
+
+.bottom-nav{
+ color: rgb(255, 255, 255);
+ padding: 10px 10%;
+ background-color: #000000;
+}
+
+
+.ready-to-conquer{
+  font-size: 28px;
+  text-transform: uppercase;
+}
+
+
+.nav-sect{
+ align-items: center;
+ display: flex;
+ justify-content: space-between;
+}
+
+ul{
+ display: flex;
+ gap: 30px;
+ padding: 1% 0;
+}
+
+.origin{
+  font-family: exo;
+ padding: 1% 0;
+}
+
+.bottom-nav-a{
+  font-family: exo;
+ color: rgb(255, 255, 255);
+}
+
+hr{
+  border: .2px solid;
+  color: #e649196b;
+}
+
+
+.chatbot-header {
+  background-color: #333333;
+  color: white;
+  padding: 10px;
+  font-size: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-buttons {
+  display: flex;
+  gap: 5px; /* Adjust the gap to control spacing between the buttons */
+}
+
+.reset-btn, .close-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.reset-btn:hover {
+  background-color: #ff6600;
+}
+
+.close-btn:hover {
+  color: #ff6600;
+}
+
+
+/* =========================================================
+   RESPONSIVE — shared header, nav, footer, chatbot
+   Tablet: <= 1024px   Phone: <= 768px   Small phone: <= 480px
+   ========================================================= */
+@media (max-width: 1024px) {
+  /* hide sideways overflow without turning <body> into its own scroll box */
+  html { overflow-x: hidden; }
+  body { overflow-x: clip; }
+
+  .topHead { height: auto; }
+
+  .header { padding: 0 4%; }
+  .logo { height: 80px; }
+
+  .navBar { padding: 0 2%; }
+  .navi { gap: 0; width: 100%; justify-content: space-around; }
+  .navBut { width: auto; padding: 0 1.5rem; }
+  .args { padding: 1.4rem .5rem; }
+
+  .join-container { flex-wrap: wrap; text-align: center; gap: 20px; padding: 30px 20px; }
+  .bottom-nav { padding: 10px 5%; }
+}
+
+@media (max-width: 768px) {
+  /* Header: smaller logo + wordmark, socials live in the footer */
+  .header { height: 4rem; padding: 0 3%; }
+  .rgsWord { gap: 6px; padding: 0; }
+  .logo { height: 52px; }
+  .res, .game, .soc { font-size: .8rem; }
+  .followUs { display: none; }
+
+  /* Nav: four equal tabs that always fit the screen */
+  .navBar { height: 3.25rem; padding: 0; font-size: 12px; }
+  .navi { display: grid; grid-template-columns: repeat(4, 1fr); width: 100%; }
+  .navBut { width: 100%; padding: 0; }
+  .navBut:hover { font-size: 12px; }
+  .navBut::before, .navBut:first-child:before { transform: skew(-15deg) scaleX(.9); }
+  .navBut:hover::before { transform: skew(-15deg) scaleX(.9); }
+  .args { display: flex; align-items: center; justify-content: center;
+          width: 100%; height: 100%; padding: 0 .25rem; text-align: center; }
+
+  /* Footer */
+  .join-container { flex-direction: column; font-size: 1.3rem; gap: 14px; padding: 28px 16px; }
+  .ready-to-conquer { font-size: 1.3rem; }
+  .join-button { font-size: 1rem; padding: 10px 24px; }
+  .nav-sect { flex-direction: column; gap: 14px; padding-top: 12px; }
+  .nav-sect ul { flex-wrap: wrap; justify-content: center; gap: 16px; }
+  .followUsFoot { justify-content: center; }
+  .origin { text-align: center; font-size: .8rem; padding: 10px 0; }
+
+  /* Chatbot: smaller launcher, near-full-width panel */
+  .chatBot { right: 12px; bottom: 12px; margin: 0; }
+  .loogo { width: 60px; }
+  .chatbot-box { right: 12px; left: 12px; width: auto; bottom: 84px; max-height: 70vh; }
+  .chatbot-footer input { font-size: 16px; } /* stops iOS zooming into the input */
+  .faq-buttons button { font-size: 14px; }
+  .message { max-width: 85%; }
+}
+
+@media (max-width: 480px) {
+  .res, .game, .soc { font-size: .7rem; }
+  .logo { height: 56px; }
+  .navBar { font-size: 11px; }
+}

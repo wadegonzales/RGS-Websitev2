@@ -1,0 +1,595 @@
+  .interface{
+    background-color: #181818;
+    position: relative;
+    width: 100%;
+    height: 85%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+  }
+
+  body {
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out; /* Duration of the fade-in effect */
+  }
+  
+  body.loaded {
+    opacity: 1;
+  }
+  /* 
+ .interface::before{
+    content: "";
+    top: 0;
+    position: absolute;
+    background-image: linear-gradient(#1f1f1f,transparent);
+    z-index: -1;
+    height: 100%;
+    width: 100%;
+  }*/
+
+.navBar{
+  box-shadow: 0 5px 10px 5px #111111;
+}
+
+.imgGrain{
+    opacity: .3;
+    mix-blend-mode: soft-light;
+    background-image: url(./grainy.webp);
+    background-position: 0 0;
+    background-size: 100px 100px;
+    position: absolute;
+    inset: 0%
+  }
+
+.imgPattern{
+    opacity: .12;
+    mix-blend-mode: multiply;
+    background-image: url(./pattern.svg);
+    background-position: 0 0;
+    background-size: 800px 800px;
+    position: absolute;
+    inset: 0%
+  }
+
+  .carousel {
+    height: 90%;
+    width: 70%;
+    position: absolute;
+    overflow: hidden;
+    clip-path: polygon(5% 0, 100% 0, 100% 95%, 95% 100%, 0 100%, 0 5%);
+  }
+
+  .gradient-carousel{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    background-image: linear-gradient(transparent, black);
+    z-index: 1;
+  }
+
+  .bilbord{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .carouselSlides {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  .carousel-slide-label{
+    padding: 6% 5%;
+    position: absolute;
+    z-index: 1111;
+    bottom: 0;
+    color: white;
+  }
+
+  .carousel-slide-label-h1{
+    line-height: 1;
+    margin: 0;
+    padding: 0;
+    font-family: Anton;
+    font-size: 100px;
+    padding: 0;
+  }
+
+  .carousel-slide-label-p{
+    width: 60%;
+    font-family: exo;
+  }
+
+.slide {
+    position: relative;
+    min-width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+.slide > img {
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    width: 100%;
+    height: 100%;
+}
+
+.carouselButton {
+    position: absolute;
+    background-color: transparent;
+    color: white;
+    cursor: pointer;
+    width: 5%;
+    padding: 0 0.5rem;
+    border: none;
+    height: 100%;
+    font-size: 2rem;
+    top: 50%;
+    z-index: 12;
+    transform: translateY(-50%);
+    transition: all .3s;
+}
+
+#next {
+    right: 0;
+}
+
+.carouselButton:hover {
+    color: #FF6400;
+    background-color: rgba(0, 0, 0, 0.233);
+}
+
+
+
+  .Games{
+    position: relative;
+    background-color: #181818;
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    height: 100vh;
+    width: 100%;
+    padding: 2% 15%;
+  }
+
+  .imgGrainGames{
+    opacity: .3;
+    mix-blend-mode: soft-light;
+    background-image: url(./grainy.webp);
+    background-position: 0 0;
+    background-size: 100px 100px;
+    position: absolute;
+    inset: 0%
+  }
+
+  
+  .imgPatternGames{
+    opacity: .12;
+    mix-blend-mode: multiply;
+    background-image: url(./pattern.svg);
+    background-position: 0 0;
+    background-size: 800px 800px;
+    position: absolute;
+    inset: 0%
+  }
+
+  .gameIcons{
+    height: 50px;
+    width: 50px;
+    object-fit: cover;
+    margin: 0 70px;
+    transition: .3s;
+  }
+
+  .polygon{
+    position: relative;
+    margin: 10px;
+    display: flex;
+    z-index: 0;
+    opacity: 0;
+    justify-content: center;
+    align-items: center;
+    transform: translateY(200px);
+    background-color: rgb(22, 22, 22);
+    clip-path: polygon(5% 0, 100% 0, 100% 95%, 95% 100%, 0 100%, 0 5%);
+    transition: opacity 1s cubic-bezier(0.25, 1, 0.5, 1), 
+    transform 1s cubic-bezier(0.25, 1, 0.5, 1); /* Smooth easing */
+    transition-delay: 0s; /* Initial delay is 0 */
+  }
+
+
+  .polygon.visible {
+    opacity: 1; /* Fully visible */
+    transform: translateY(0); /* Original position */
+  }
+
+  .dev-jersey-shop.visibles {
+    opacity: 1; /* Fully visible */
+    transform: translateY(0); /* Original position */
+  }
+
+ .polygon:hover{
+  box-shadow:0 0 100px crimson;
+  background-color: rgb(44, 44, 44);
+ }
+
+ .polygon::before:hover{
+  box-shadow: crimson 0 0 10px 5px;
+ }
+
+ .vid-highlights{
+  z-index: -1;
+  transition: .5s;
+  opacity: 0;
+  box-shadow: inset 0 0 8px 5px black;
+  position: absolute;
+  object-fit: cover;
+  transform: scale(.5);
+ }
+
+ .developer-section{
+  padding-top:12%;
+  height: 60vh;
+  background-color: #181818;
+  position: relative;
+  width: 100%;
+ }
+
+ .grid-compilation{
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  background-color: black;
+ }
+
+
+ .grid-compilation::before{
+  content: '';
+  height: 100%;
+  position: absolute;
+  width: 100%;
+  background-image: linear-gradient( #181818,transparent);
+ }
+
+ .imgGrainDev{
+  opacity: .3;
+  mix-blend-mode: soft-light;
+  background-image: url(./grainy.webp);
+  background-position: 0 0;
+  background-size: 100px 100px;
+  position: absolute;
+  inset: 0%
+}
+
+.imgPatternDev{
+  opacity: .12;
+  mix-blend-mode: multiply;
+  background-image: url(./pattern.svg);
+  background-position: 0 0;
+  background-size: 800px 800px;
+  position: absolute;
+  inset: 0%
+}
+
+
+ .developer-team-container{
+  position: relative;
+  background-image: linear-gradient(45deg,#ff6600fb,#a21c01,#f3c017);
+  height: 50%;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  bottom: 0;
+ }
+
+ .developer-team-label{
+  position: absolute;
+  color: white;
+  display: flex;
+  border: #ff6600fb 1px solid;
+  top: -25%;
+  height: 150%;
+  background-image: url(./pattern.svg);
+  background-color: #161616;
+  flex-direction: column;
+  justify-content: center;
+  transform: skew(-20deg);
+  width: 27%;
+ }
+
+ .dev-team-label-unskewed{
+  gap: 2px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  transform: skew(20deg);
+  height: 100%;
+  width: 100%;
+ }
+
+ .team-title-p{
+  color: #FF6400;
+  font-size: .8rem;
+  font-family: exo;
+ }
+
+ .team-title{
+  font-size: 2rem;
+ }
+
+ .view-team-button{
+  border: 1px solid #FF5722;
+  cursor: pointer;
+  margin-top: 10px;
+  background-image: linear-gradient(45deg,#ff6600fb,#a21c01,#f3c017);
+  color: black;
+  transform: skew(-20deg);
+  transition: .2s;
+  padding: 15px 30px;
+ }
+
+ .view-team-button:hover{
+  background-image: linear-gradient(black,black);
+  
+  color: #FF5722;
+  transform: scale(1.1)skew(-20deg);
+ }
+
+ .dev-flex{
+  height: 90%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5% 15% 5% 15%;
+  gap: 1%;
+ }
+
+ .dev-jersey-shop{
+  border: 2px #FF5722 solid;
+  position: relative;
+  clip-path: polygon(5% 0, 100% 0, 100% 95%, 95% 100%, 0 100%, 0 5%);
+  width: 60%;
+  height: 100%;
+  transform: translateY(400px);
+  background-image: linear-gradient(45deg,#ff6600fb,#a21c01,#f3c017);
+  transition: .3s;
+  box-shadow: inset 0 0 10px 9px black;
+  transition: opacity 1s cubic-bezier(0.25, 1, 0.5, 1), 
+  transform 1s cubic-bezier(0.25, 1, 0.5, 1); /* Smooth easing */
+  transition-delay: 0s; /* Initial delay is 0 */
+}
+
+.dev-jersey-shop:hover{
+  box-shadow: 0 0 10px 3px #ff6600;
+}
+
+
+ .cover-gradient{
+  background-image: linear-gradient(transparent,black);
+  height: 100%;
+  width: 100%;
+  z-index: 11;
+  position: absolute;
+ }
+
+ .dev-jersey-polo{
+  height: 100%;
+  width: 100%;
+  z-index: -1;
+  object-fit: cover;
+  position: absolute;
+ }
+ .jersey-shop-label{
+  color: white;
+  font-size: 5rem;
+  font-family: anton;
+  
+ }
+
+ .jersey-shop-button,
+ .flex-join-button,
+ .visit-button{
+  cursor: pointer;
+  padding: 10px 30px;
+  background-image: linear-gradient(45deg,#ff6600fb,#a21c01,#f3c017);
+  transition: .2s;
+  border: black solid 1px;
+ }
+
+ .jersey-shop-button:hover,
+ .flex-join-button:hover,
+ .visit-button:hover{
+  background-image: linear-gradient(black,black);
+  color: #FF5722;
+  border:#FF5722 solid 1px;
+ }
+
+ .badge{
+  top: 0;
+  width: 20%;
+  text-align: center;
+  background-image: linear-gradient(45deg,#ff6600fb,#a21c01,#f3c017);
+  padding: 4px;
+  transform: skew(-30deg);
+  position: absolute;
+ }
+
+ .bottomLabel{
+  bottom: 0;
+  padding: 20px;
+  z-index: 111;
+  position: absolute;
+ }
+
+ .flex-two{
+  gap:1%;
+  overflow: visible;
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  transform: translateY(400px);
+  width: 40%;
+  height: 100%;
+  transition: opacity 1s cubic-bezier(0.25, 1, 0.5, 1), 
+  transform 1s cubic-bezier(0.25, 1, 0.5, 1); /* Smooth easing */
+  transition-delay: .2s; /* Initial delay is 0 */
+ }
+
+ .flex-two.show{
+  transform: translateY(0);
+  opacity: 1;
+ }
+
+
+
+ .flex-two-visit,
+ .flex-two-join{
+  z-index: 1111;
+  border: 1px #FF5722 solid;
+  position: relative;
+  height: 50%;
+  width: 100%;
+  background-image: linear-gradient(45deg,#ff6600fb,#a21c01,#f3c017);
+ }
+
+ .flex-two-join{
+  overflow: visible;
+ }
+
+ .rgsOverlay{
+  left: 10%;
+  position: absolute;
+  bottom: 0;
+  height: 130%;
+  overflow: visible;
+  object-fit: cover;
+ }
+
+
+
+ .join-us-container,
+ .team-rgs-container{
+  position: absolute;
+  padding: 10px;
+  bottom: 0;
+  z-index: 2222;
+ }
+
+ .join-label,
+ .visit-label{
+  color: white;
+  font-family: anton;
+  font-size: 2.5rem;
+ }
+ .join-us-image{
+  height: 100%;
+  z-index: -1;
+  width: 100%;
+  object-fit: cover;
+ }
+ 
+
+ .team-rgs{
+  z-index: -1;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+ }
+
+
+ .team{
+  width: 30%;
+ }
+
+ 
+
+
+  /*
+  top: 50%;
+  transform: translateY(-50%);
+  background-image: linear-gradient(rgb(41, 0, 0), rgb(0, 0, 0));
+
+
+
+
+
+
+
+/* =========================================================
+   RESPONSIVE — homepage
+   ========================================================= */
+@media (max-width: 1024px) {
+  .interface { height: 70vh; }
+  .slide > img.bilbord { object-position: center !important; } /* beats the inline offsets */
+  .carousel { width: 90%; }
+  .carousel-slide-label-h1 { font-size: 64px; }
+  .carousel-slide-label-p { width: 85%; }
+
+  .Games { height: auto; padding: 4% 5%; }
+  .polygon { height: 16rem; }
+  .gameIcons { margin: 0; }
+
+  .developer-section { height: auto; padding: 8rem 0 6rem; }
+  .developer-team-container { height: 12rem; }
+  .developer-team-label { width: 45%; }
+
+  .grid-compilation { height: auto; }
+  .dev-flex { padding: 5%; height: auto; min-height: 80vh; }
+  .dev-jersey-shop { min-height: 70vh; }
+  .jersey-shop-label { font-size: 3.5rem; }
+}
+
+@media (max-width: 768px) {
+  /* Hero carousel */
+  .interface { height: 62vh; min-height: 420px; }
+  .carousel { width: 94%; height: 92%; }
+  .carousel-slide-label { padding: 8% 7% 12%; }
+  .carousel-slide-label-h1 { font-size: 2rem; margin-bottom: 8px; }
+  .carousel-slide-label-p { width: 100%; font-size: .85rem; line-height: 1.4; }
+  .carouselButton { width: 12%; font-size: 1.4rem; }
+
+  /* Game tiles: 2 columns */
+  .Games { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 1.5rem 4%; gap: 4px; }
+  .polygon { height: 9.5rem; margin: 4px; }
+  .gameIcons { height: 56px; width: 56px; }
+  .polygon.D .gameIcons { height: 110px !important; width: 110px !important; }
+
+  /* "Meet the teams" banner */
+  .developer-section { padding: 5rem 0 4rem; }
+  .developer-team-container { height: 9rem; }
+  .developer-team-label { width: 72%; top: -30%; height: 160%; }
+  .team-title { font-size: 1.6rem; }
+  .view-team-button { padding: 12px 24px; }
+
+  /* Jersey / sign-up / community grid: stacked */
+  .dev-flex { flex-direction: column; padding: 1.5rem 4% 3rem; gap: 12px; min-height: 0; }
+  .dev-jersey-shop { width: 100%; height: 62vh; min-height: 380px; }
+  .jersey-shop-label { font-size: 2.4rem; }
+  .dev-jersey-polo { object-position: center 15%; }
+  .badge { width: 30%; }
+  .flex-two { width: 100%; height: auto; gap: 12px; }
+  .flex-two-join, .flex-two-visit { height: 15rem; }
+  .join-label, .visit-label { font-size: 1.7rem; }
+}
+
+@media (max-width: 480px) {
+  .carousel-slide-label-h1 { font-size: 1.6rem; }
+  .carousel-slide-label-p { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .polygon { height: 8rem; }
+  .developer-team-label { width: 82%; }
+}
+
+/* Touch screens can't hover: show each game icon clearly and skip the hover glow */
+@media (hover: none) {
+  .polygon:hover { box-shadow: none; }
+}
